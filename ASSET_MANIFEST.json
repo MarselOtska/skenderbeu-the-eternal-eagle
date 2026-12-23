@@ -1,0 +1,383 @@
+{
+  "units": "metres",
+  "axis": "Three.js Y up, route toward -Z",
+  "scenes": [
+    {
+      "path": "public/world/bay-0.glb",
+      "triangles": 17544,
+      "downloadBytes": 698648,
+      "compression": "EXT_meshopt_compression",
+      "license": "Original museum geometry",
+      "historicalSource": "Artistic reconstruction",
+      "lightmap": "world/gi-0.webp",
+      "uvSet": 1,
+      "linearRange": 3
+    },
+    {
+      "path": "public/world/bay-1.glb",
+      "triangles": 15924,
+      "downloadBytes": 676524,
+      "compression": "EXT_meshopt_compression",
+      "license": "Original museum geometry",
+      "historicalSource": "Artistic reconstruction",
+      "lightmap": "world/gi-1.webp",
+      "uvSet": 1,
+      "linearRange": 3
+    },
+    {
+      "path": "public/world/bay-2.glb",
+      "triangles": 15924,
+      "downloadBytes": 686432,
+      "compression": "EXT_meshopt_compression",
+      "license": "Original museum geometry",
+      "historicalSource": "Artistic reconstruction",
+      "lightmap": "world/gi-2.webp",
+      "uvSet": 1,
+      "linearRange": 3
+    },
+    {
+      "path": "public/world/bay-3.glb",
+      "triangles": 16248,
+      "downloadBytes": 700780,
+      "compression": "EXT_meshopt_compression",
+      "license": "Original museum geometry",
+      "historicalSource": "Artistic reconstruction",
+      "lightmap": "world/gi-3.webp",
+      "uvSet": 1,
+      "linearRange": 3
+    },
+    {
+      "path": "public/world/bay-4.glb",
+      "triangles": 17712,
+      "downloadBytes": 762748,
+      "compression": "EXT_meshopt_compression",
+      "license": "Original museum geometry",
+      "historicalSource": "Artistic reconstruction",
+      "lightmap": "world/gi-4.webp",
+      "uvSet": 1,
+      "linearRange": 3
+    }
+  ],
+  "textures": [
+    {
+      "path": "public/art/chart.webp",
+      "width": 1364,
+      "height": 1180,
+      "compression": "webp",
+      "downloadBytes": 622270,
+      "estimatedGPUMipBytes": 8584107,
+      "license": "Public domain",
+      "historicalSource": "Bartolomeo Pareto"
+    },
+    {
+      "path": "public/art/crespi.webp",
+      "width": 800,
+      "height": 936,
+      "compression": "webp",
+      "downloadBytes": 297378,
+      "estimatedGPUMipBytes": 3993600,
+      "license": "Public domain",
+      "historicalSource": "Crespi Castoldi"
+    },
+    {
+      "path": "public/art/fortress.webp",
+      "width": 1344,
+      "height": 800,
+      "compression": "webp",
+      "downloadBytes": 146654,
+      "estimatedGPUMipBytes": 5734400,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/gate.webp",
+      "width": 896,
+      "height": 512,
+      "compression": "webp",
+      "downloadBytes": 87658,
+      "estimatedGPUMipBytes": 2446678,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/helmet.webp",
+      "width": 1750,
+      "height": 1335,
+      "compression": "webp",
+      "downloadBytes": 199944,
+      "estimatedGPUMipBytes": 12460000,
+      "license": "CC0",
+      "historicalSource": "Jebulon, KHM A127"
+    },
+    {
+      "path": "public/art/horizon.webp",
+      "width": 1344,
+      "height": 800,
+      "compression": "webp",
+      "downloadBytes": 119342,
+      "estimatedGPUMipBytes": 5734400,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/portrait.webp",
+      "width": 1417,
+      "height": 1900,
+      "compression": "webp",
+      "downloadBytes": 692004,
+      "estimatedGPUMipBytes": 14358934,
+      "license": "Public domain",
+      "historicalSource": "Cristofano dell’Altissimo, Uffizi"
+    },
+    {
+      "path": "public/art/room-0.webp",
+      "width": 1280,
+      "height": 760,
+      "compression": "webp",
+      "downloadBytes": 329230,
+      "estimatedGPUMipBytes": 5188267,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/room-1.webp",
+      "width": 1280,
+      "height": 760,
+      "compression": "webp",
+      "downloadBytes": 247280,
+      "estimatedGPUMipBytes": 5188267,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/room-2.webp",
+      "width": 1280,
+      "height": 760,
+      "compression": "webp",
+      "downloadBytes": 251988,
+      "estimatedGPUMipBytes": 5188267,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/room-3.webp",
+      "width": 1280,
+      "height": 760,
+      "compression": "webp",
+      "downloadBytes": 201780,
+      "estimatedGPUMipBytes": 5188267,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/room-4.webp",
+      "width": 1280,
+      "height": 760,
+      "compression": "webp",
+      "downloadBytes": 89470,
+      "estimatedGPUMipBytes": 5188267,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/room-5.webp",
+      "width": 1280,
+      "height": 760,
+      "compression": "webp",
+      "downloadBytes": 151952,
+      "estimatedGPUMipBytes": 5188267,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/art/siege.webp",
+      "width": 1750,
+      "height": 1353,
+      "compression": "webp",
+      "downloadBytes": 1093594,
+      "estimatedGPUMipBytes": 12628000,
+      "license": "Public domain",
+      "historicalSource": "Polona 1578"
+    },
+    {
+      "path": "public/art/study.webp",
+      "width": 1417,
+      "height": 1900,
+      "compression": "webp",
+      "downloadBytes": 772204,
+      "estimatedGPUMipBytes": 14358934,
+      "license": "CC0",
+      "historicalSource": "After Cristofano dell’Altissimo"
+    },
+    {
+      "path": "public/world/ashlar-diff.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 273176,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/ashlar-nor_gl.ktx2",
+      "width": 1024,
+      "height": 1024,
+      "compression": "KTX2 UASTC",
+      "downloadBytes": 1364963,
+      "estimatedGPUMipBytes": 1398102,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/ashlar-nor_gl.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 431398,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/ashlar-rough.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 41802,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/floor-diff.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 149198,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/floor-nor_gl.ktx2",
+      "width": 1024,
+      "height": 1024,
+      "compression": "KTX2 UASTC",
+      "downloadBytes": 1336610,
+      "estimatedGPUMipBytes": 1398102,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/floor-nor_gl.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 272582,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/floor-rough.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 60260,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/gi-0.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 172126,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/world/gi-1.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 205442,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/world/gi-2.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 210068,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/world/gi-3.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 211484,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/world/gi-4.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 204758,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "Original exhibition production",
+      "historicalSource": "Contemporary reconstruction"
+    },
+    {
+      "path": "public/world/rib-diff.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 248278,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/rib-nor_gl.ktx2",
+      "width": 1024,
+      "height": 1024,
+      "compression": "KTX2 UASTC",
+      "downloadBytes": 1352176,
+      "estimatedGPUMipBytes": 1398102,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/rib-nor_gl.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 331414,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    },
+    {
+      "path": "public/world/rib-rough.webp",
+      "width": 1024,
+      "height": 1024,
+      "compression": "webp",
+      "downloadBytes": 77058,
+      "estimatedGPUMipBytes": 5592406,
+      "license": "CC0",
+      "historicalSource": "Poly Haven"
+    }
+  ]
+}

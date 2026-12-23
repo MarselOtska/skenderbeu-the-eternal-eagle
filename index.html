@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skënderbeu — The Eternal Eagle</title>
+<meta name="description" content="Walk through an imagined Albanian mountain fortress and explore the life of Gjergj Kastrioti Skënderbeu, from his origins to the League of Lezhë and his enduring legacy.">
+<meta name="theme-color" content="#101110"><link rel="icon" href="/art/eagle.svg">
+<link rel="preload" as="image" href="/art/fortress.webp" fetchpriority="high">
+</head>
+<body>
+<main id="route">
+<div id="stage">
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="still" aria-hidden="true"></div>
+<div id="arrival"><img src="/art/fortress.webp" fetchpriority="high" alt=""></div>
+<div id="veil"></div><div id="shade"></div>
+<header>
+<button id="home" aria-label="Skënderbeu"><img src="/art/eagle.svg" alt=""></button>
+<div class="tools">
+<div id="langs"><button lang="en">EN</button><span>/</span><button lang="sq">SQ</button></div>
+<i class="divider"></i>
+<button id="audio"><span id="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="soundLabel"></span></button>
+<i class="divider"></i>
+<button id="menu"><span id="menuLabel"></span><svg width="30" height="20" viewBox="0 0 30 20"><path d="M1 6H29M1 14H29"/></svg></button>
+</div>
+</header>
+<section id="title">
+<div class="overline"><i></i>Gjergj Kastrioti<i></i></div>
+<h1>Skënderbeu</h1>
+<div id="subtitle"></div>
+<div class="dates">1405 <b></b> 1468</div>
+</section>
+<section id="prologue" hidden></section><section id="label" aria-live="polite"></section>
+<nav id="rail"></nav>
+<footer>
+<button id="index"><span class="num" id="num">01</span><span id="track"><i></i></span><span class="num total">06</span><span id="current"></span></button>
+<button id="next"><span class="circle"><svg width="18" height="24" viewBox="0 0 18 24"><path d="M9 2v19M2 14l7 7 7-7"/></svg></span><span id="scrollText"></span></button>
+<div class="endtools">
+<button id="archive"><svg width="23" height="22" viewBox="0 0 24 22"><path d="M12 5Q8 2 2 3v15q6-1 10 2 4-3 10-2V3q-6-1-10 2v15"/></svg><span></span></button>
+<i class="divider"></i>
+<button id="full"><svg height="21" width="21" viewBox="0 0 22 22"><path d="M2 8V2h6m6 0h6v6m0 6v6h-6m-6 0H2v-6"/></svg></button>
+</div>
+</footer>
+<div id="audioPanel" hidden></div>
+</div>
+</main>
+<dialog id="sheet" aria-labelledby="heading"></dialog>
+<noscript><article style="padding:5vw;background:#101110;color:#e6dcc6"><h1>Gjergj Kastrioti Skënderbeu</h1><p>Born around 1405, Skënderbeu returned to Krujë in 1443. The League of Lezhë chose him as commander in 1444. He led resistance to Ottoman expansion until his death in Lezhë on 17 January 1468.</p><p lang="sq">Skënderbeu lindi rreth vitit 1405 dhe u kthye në Krujë më 1443. Lidhja e Lezhës e zgjodhi komandant më 1444. Ai udhëhoqi qëndresën kundër zgjerimit osman deri në vdekjen e tij më 17 janar 1468.</p></article></noscript>
+<script type="module" src="/src/main.ts"></script></body></html>
