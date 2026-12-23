@@ -41,4 +41,4 @@ npm run build
 
 ## Deployment
 
-`npm run build` writes a static site to `dist/`. Asset paths start at the domain root, so host it there. A subfolder such as a GitHub Pages project site needs path changes first.
+`npm run build` writes a static site to `dist/`. Asset paths are relative, so it runs from a domain root or a subfolder. The live site at https://marselotska.github.io/skenderbeu-the-eternal-eagle/ is served by GitHub Pages from the `gh-pages` branch, which holds a copy of `dist/` plus an empty `.nojekyll` file.

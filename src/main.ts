@@ -81,6 +81,7 @@ function about(){
  <p>${tr('The mountains around Krujë gave defenders a view over the coastal plain. This digital exhibition follows Gjergj Kastrioti from his early years in Ottoman service to the long afterlife of his image.','Malet përreth Krujës u jepnin mbrojtësve një pamje mbi fushën bregdetare. Ekspozita ndjek Gjergj Kastriotin nga vitet në shërbimin osman te kujtesa e tij në art.')}</p>
  <p>${tr('The fortress and mountain scenes are modern artistic reconstructions. The landscapes were generated with AI. The rooms are an original 3D design. The red standard is a visual interpretation. The portraits are posthumous.','Kalaja dhe malet janë rindërtime artistike moderne. Peizazhet u krijuan me inteligjencë artificiale. Sallat janë projektim origjinal 3D. Flamuri i kuq është interpretim artistik. Portretet u pikturuan pas vdekjes së Skënderbeut.')}</p>
  <p>${tr('Scroll or use the arrow keys to travel. Choose a work to view it in detail. Escape returns to the exhibition.','Lëviz faqen ose përdor shigjetat për të udhëtuar. Zgjidh një vepër për ta parë nga afër. Tasti Esc të kthen në ekspozitë.')}</p>
+ <p>${tr('Designed and developed by Marsel Otska, with love for Skënderbeu.','Dizajnuar dhe zhvilluar nga Marsel Otska, me dashuri për Skënderbeun.')}</p>
  <a href="https://www.britannica.com/biography/Skanderbeg" target="_blank" rel="noopener">Encyclopaedia Britannica · Skanderbeg ↗</a>
  ${exhibits.slice(0,5).map(e=>`<a href="${e.url}" target="_blank" rel="noopener">${e.source} ↗</a>`).join('')}
  <button class="link" id="back">${tr('Chapters','Kapitujt')} ${arrow}</button></div>`)
@@ -190,7 +191,7 @@ function tick(time:number,ms:number){
  canvas.hidden=still||arrival===1
  const poster=el('#still')
  poster.hidden=!still||!i
- if(!poster.hidden)poster.style.backgroundImage='url(/art/'+(i===5?'horizon':'room-'+(i-1))+'.webp)'
+ if(!poster.hidden)poster.style.backgroundImage='url(art/'+(i===5?'horizon':'room-'+(i-1))+'.webp)'
  el('#arrival').style.opacity=String(arrival)
  if(arrival)el('#arrival img').style.transform=still?'none':`scale(${1+p*2.35})`
  el('#title').style.opacity=String(still?Number(!i):1-clamp((p-.018)/.028))

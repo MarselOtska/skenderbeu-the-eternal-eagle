@@ -76,15 +76,15 @@ export class World{
   this.cache.set(url,m);return m
  }
  async bay(i:number){
-  const gi=this.texture('/world/gi-'+i+'.webp');gi.channel=1;gi.flipY=false
-  const group=(await this.loader.loadAsync('/world/bay-'+i+'.glb')).scene
+  const gi=this.texture('world/gi-'+i+'.webp');gi.channel=1;gi.flipY=false
+  const group=(await this.loader.loadAsync('world/bay-'+i+'.glb')).scene
   if(this.disposed)return
   group.traverse(o=>{
    if(!(o instanceof T.Mesh))return
    const key=o.material.name.replace(/^web[-_]/,'').split('.')[0]
    const m=new T.MeshStandardMaterial({lightMap:gi,lightMapIntensity:8.6})
    if(['ashlar','floor','rib'].includes(key)){
-    const tex=(suffix:string)=>{const a=this.texture('/world/'+key+'-'+suffix+'.webp',suffix==='diff');a.wrapS=a.wrapT=T.RepeatWrapping;a.flipY=false;return a}
+    const tex=(suffix:string)=>{const a=this.texture('world/'+key+'-'+suffix+'.webp',suffix==='diff');a.wrapS=a.wrapT=T.RepeatWrapping;a.flipY=false;return a}
     m.map=tex('diff');m.normalMap=this.normals.get(key)??tex('nor_gl');m.normalScale.set(.65,.65);m.roughnessMap=tex('rough')
    }else{
     m.color.set(key==='bronze'?0xb89154:0x434044);m.metalness=key==='bronze'?.79:.7;m.roughness=.51
@@ -94,7 +94,7 @@ export class World{
   })
   const e=spec.exhibits[i]
   if(e){
-   const mat=new T.MeshBasicMaterial({map:this.texture('/art/'+e.id+'.webp'),toneMapped:false})
+   const mat=new T.MeshBasicMaterial({map:this.texture('art/'+e.id+'.webp'),toneMapped:false})
    const panel=new T.Mesh(new T.PlaneGeometry(...e.size),mat);panel.rotation.y=-Math.PI/2
    panel.position.copy(vector(e.position));panel.userData.index=i;this.panels.push(panel);group.add(panel)
   }
@@ -104,21 +104,21 @@ export class World{
   if(new URLSearchParams(location.search).get('quality')==='cinema'){
    const {Finish}=await import('./Finish')
    this.finish=new Finish(this.renderer,this.scene,this.camera)
-   this.ktx=new KTX2Loader().setTranscoderPath('/basis/').detectSupport(this.renderer)
+   this.ktx=new KTX2Loader().setTranscoderPath('basis/').detectSupport(this.renderer)
    await Promise.all(['floor','ashlar','rib'].map(async key=>{
     try{
-     const normal=await this.ktx!.loadAsync('/world/'+key+'-nor_gl.ktx2')
+     const normal=await this.ktx!.loadAsync('world/'+key+'-nor_gl.ktx2')
      normal.wrapS=normal.wrapT=T.RepeatWrapping
      this.normals.set(key,normal)
     }catch{/* WebP fallback below */}
    }))
   }
   if(!slice){
-   const pano=this.texture('/art/horizon.webp')
+   const pano=this.texture('art/horizon.webp')
    const backdrop=new T.Mesh(new T.PlaneGeometry(138,82),new T.MeshBasicMaterial({map:pano,toneMapped:false,fog:false}))
    backdrop.position.set(0,3,-102);this.scene.add(backdrop)
    const left=backdrop.clone();left.rotation.y=Math.PI/2;left.position.set(-24,4,-28);this.scene.add(left)
-   const env=this.texture('/art/fortress.webp');env.mapping=T.EquirectangularReflectionMapping;this.scene.environment=env
+   const env=this.texture('art/fortress.webp');env.mapping=T.EquirectangularReflectionMapping;this.scene.environment=env
    this.scene.environmentIntensity=.085
   }
   await this.bay(slice?1:0)

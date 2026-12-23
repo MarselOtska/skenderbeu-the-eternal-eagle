@@ -2,12 +2,13 @@
   "name": "skenderbeu-the-eternal-eagle",
   "version": "1.0.0",
   "private": true,
+  "author": "Marsel Otska",
   "description": "A bilingual, scroll-driven 3D exhibition about Gjergj Kastrioti Skënderbeu",
   "license": "UNLICENSED",
   "scripts": {
     "test": "node qa/verify.mjs",
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build --base=./",
     "preview": "vite preview"
   },
   "type": "module",

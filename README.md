@@ -2,6 +2,10 @@
 
 *Shqiponja e Përjetshme*
 
+**[Enter the exhibition](https://marselotska.github.io/skenderbeu-the-eternal-eagle/)**
+
+Designed and developed by **[Marsel Otska](https://github.com/MarselOtska)**, with love for Skënderbeu.
+
 ![A crimson standard over a stone fortress at dawn, with the title Skënderbeu, The Eternal Eagle, 1405 to 1468](docs/screenshots/prologue.jpg)
 
 > They gave you a new name, Gjergj,<br>
@@ -50,6 +54,14 @@
 </details>
 
 The poems were written for this project. The history beneath them is real.
+
+## With love, for Skënderbeu
+
+Some heroes are learned from books. This one is learned at home, in the voices of parents and the red of a flag, long before a child can read a date.
+
+I built this for him: for the boy taken far from his mountains who never forgot the road back, and for a people who still say his name as if he might answer. Every stone and every shadow here is a small way of saying thank you.
+
+*Me dashuri për Skënderbeun. Faleminderit që na mësove si qëndrohet.*
 
 ## The man beneath the legend
 
@@ -120,6 +132,18 @@ npm test
 
 ## How it is made
 
+| Technology | Use |
+| --- | --- |
+| TypeScript | The application, with no UI framework |
+| Three.js (WebGL) and GLSL | The 3D walk, mist and film finish |
+| GSAP ScrollTrigger | Scroll drives the camera |
+| Vite | Build and development server |
+| Blender and Cycles (Python) | Rooms, stone and baked light |
+| glTF, Meshopt, KTX2, WebP | Compressed models and textures |
+| Web Audio | Synthesised wind and tone |
+| MFLUX with Z-Image Turbo | AI-generated landscapes |
+| Playwright | Browser checks and screenshots |
+
 Vanilla TypeScript, Three.js, GSAP ScrollTrigger and Vite in the browser. Blender and Cycles for the stone and its baked light. A single file, [`architecture.json`](architecture.json), defines the rooms, exhibits and camera route for both.
 
 | Document | Contents |
@@ -142,3 +166,5 @@ No licence has been granted for the original code, writing and 3D work. The hist
 ---
 
 *Malet kujtojnë.* The mountains remember.
+
+#Skenderbeu #Skanderbeg #GjergjKastrioti #Albania #Shqiperia #Kruja #ThreeJS #WebGL #Blender #CreativeCoding #DigitalMuseum
