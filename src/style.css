@@ -202,8 +202,17 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important}}
 #prologue{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:80%;text-align:center;pointer-events:none;text-shadow:0 2px 14px #000,0 1px 5px #000}
+#prologue .link{pointer-events:auto;margin-left:auto;margin-right:auto}
 #prologue p{margin:18px auto 0;color:var(--paper)}
 #sheet.study::backdrop{background:transparent;backdrop-filter:none}
 .studyWrap{backdrop-filter:blur(8px)}
 @media(min-aspect-ratio:2/1){#arrival img{object-position:center 21%}}
 @media(min-width:651px) and (max-width:900px){#stage:not([data-chapter="0"]) #still{background-size:auto 78%;background-position:78% top}}
+#songs{margin-top:72px;scroll-margin-top:96px}
+#songs h3{font:450 clamp(28px,2.65vw,54px)/1.12 var(--display)}
+#songs p{margin:18px 0 28px;max-width:62ch}
+.song{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between;padding:18px 0;border-top:1px solid #eee3ce30}
+.song strong{display:block;font:450 clamp(21px,1.7vw,32px)/1.2 var(--display)}
+.song small{display:block;margin-top:6px}
+.song a{color:var(--parchment)}
+.song audio{width:min(360px,100%);height:40px;color-scheme:dark}

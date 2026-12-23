@@ -1,7 +1,7 @@
 import './style.css'
 import {gsap} from 'gsap'
 import {ScrollTrigger} from 'gsap/ScrollTrigger'
-import {chapters,exhibits,places} from './content'
+import {songs,chapters,exhibits,places} from './content'
 import {Sound} from './Sound'
 import type {World} from './World'
 
@@ -29,7 +29,8 @@ function translate(){
  document.documentElement.lang=lang?'sq':'en'
  document.title='Skënderbeu — '+tr('The Eternal Eagle','Shqiponja e Përjetshme')
  el('#subtitle').textContent=tr('The Eternal Eagle','Shqiponja e Përjetshme')
- el('#prologue').innerHTML='<h2>'+chapters[0].text[lang]+'</h2><p>'+tr('In the fifteenth century, the fortress of Krujë guarded the plain below the Albanian mountains.','Në shekullin XV, kalaja e Krujës ruante fushën rrëzë maleve shqiptare.')+'</p>'
+ el('#prologue').innerHTML='<h2>'+chapters[0].text[lang]+'</h2><p>'+tr('In the fifteenth century, the fortress of Krujë guarded the plain below the Albanian mountains.','Në shekullin XV, kalaja e Krujës ruante fushën rrëzë maleve shqiptare.')+'</p>'+'<button id="hear" class="link">'+tr('Enter with sound','Hyr me zë')+' '+arrow+'</button>'
+ el('#hear').onclick=()=>{sound.muted=false;sound.start();sound.move(p);el('#hear').hidden=true;translateSound()}
  el('#menuLabel').textContent=tr('Chapters','Kapitujt')
  el('#menu').setAttribute('aria-label',el('#menuLabel').textContent!)
  el('#archive span').textContent=tr('Archive','Arkivi')
@@ -88,18 +89,27 @@ function about(){
  el('#back').onclick=menu
 }
 let query='',year=-1
+sheet.addEventListener('close',()=>{sheet.querySelectorAll('audio').forEach(a=>a.pause());sound.hushed=false;sound.mix()})
 function archive(back=false){
  focused=false
  if(!back){query='';year=-1}
  openSheet('archive',`<div class="wrap"><div class="eyebrow">${tr('Historical collection','Koleksioni historik')}</div><h2 id="heading">${tr('The Archive','Arkivi')}</h2>
  <input id="search" type="search" autocomplete="off" aria-label="${tr('Search exhibits','Kërko në arkiv')}" placeholder="${tr('Search by title, date or artist','Kërko sipas titullit, datës ose artistit')}">
  <nav class="row years" aria-label="${tr('Timeline','Kronologjia')}">${[tr('All','Të gjitha'),'1405','1443','1444','1450','1468'].map((v,i)=>`<button data-year="${i-1}">${v}</button>`).join('')}</nav>
- <div id="results" aria-live="polite"></div></div>`)
+ <div id="results" aria-live="polite"></div>
+ <section id="songs"><h3>${tr('Songs of the eagle','Këngët e shqiponjës')}</h3><p>${tr('Albanian songs of flag and homeland, recorded between 1917 and 1919. They come from the national movement, four and a half centuries after his death, and are not music of his time.','Këngë shqiptare për flamurin dhe atdheun, të regjistruara nga viti 1917 deri në 1919. Vijnë nga lëvizja kombëtare, katër shekuj e gjysmë pas vdekjes së tij, dhe nuk janë muzikë e kohës së tij.')}</p>
+ ${songs.map(s=>`<div class="song"><div><strong lang="sq">${s.title}</strong><small>${lang===0?s.en+' · ':''}${s.by}, ${s.year} · <a target="_blank" rel="noopener" href="${s.url}">${s.source} ↗</a></small></div><audio controls preload="none" src="songs/${s.id}.mp3" aria-label="${s.title}"></audio></div>`).join('')}</section></div>`)
+ const players=[...sheet.querySelectorAll('audio')]
+ players.forEach(a=>{
+  a.onplay=()=>{players.forEach(b=>{if(b!==a)b.pause()});sound.hushed=true;sound.mix()}
+  a.onpause=()=>{if(players.every(b=>b.paused)){sound.hushed=false;sound.mix()}}
+ })
  const input=el<HTMLInputElement>('#search');input.value=query
  function results(){
   const order=[2,3,1,0,4,5],c=chapters[year+1]
   const normalize=(s:string)=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase()
   const records=order.filter(i=>normalize(JSON.stringify(exhibits[i])+' '+['1405 1450','1443','1444','1450 1468','1468','1468'][i]).includes(normalize(query.trim()))&&(year<0||[[0],[1],[2],[3,0],[4,5]][year].includes(i)))
+  el('#songs').hidden=year>=0||!!query.trim()
   el('#results').innerHTML=(year<0?'':`<p>${c.text[lang]}</p><button class="link" data-go="${year+1}">${c.title[lang]} ${arrow}</button>`)+`<div class="list archiveList">${records.map(i=>{const e=exhibits[i];return `<button data-study="${i}"><img alt="" src="${e.image}"><span>${e.date}</span>${e.title[lang]}${arrow}</button>`}).join('')}</div>`+(records.length?'':`<p>${tr('No matching exhibits. Try another date or name.','Nuk u gjet asnjë objekt. Provo një datë ose emër tjetër.')}</p>`)
   sheet.querySelectorAll<HTMLButtonElement>('[data-study]').forEach(b=>b.onclick=()=>study(Number(b.dataset.study),true))
   sheet.querySelectorAll<HTMLButtonElement>('[data-year]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.year)===year)))
@@ -130,8 +140,9 @@ function translateSound(){
  const on=sound.playing&&!sound.muted
  const label=on?tr('Sound on','Zëri aktiv'):tr('Sound off','Pa zë')
  el('#audio').classList.toggle('playing',on);el('#soundLabel').textContent=label
- el('#audio').setAttribute('aria-label',label);el('#audio').setAttribute('aria-expanded',String(!panel.hidden))
- panel.innerHTML=`<label class="eyebrow" for="volume">${tr('Volume','Volumi')}</label><input id="volume" type="range" min="0" max="100" value="${sound.volume*100}"><div class="row"><button id="mute">${sound.muted?tr('Unmute','Aktivizo'):tr('Mute','Hesht')}</button><button id="pause">${sound.playing?tr('Pause','Ndalo'):tr('Play','Luaj')}</button></div>`
+ el('#audio').setAttribute('aria-label',label);const hear=document.querySelector<HTMLElement>('#hear');if(hear)hear.hidden=on;el('#audio').setAttribute('aria-expanded',String(!panel.hidden))
+ panel.innerHTML=`<label class="eyebrow" for="volume">${tr('Volume','Volumi')}</label><input id="volume" type="range" min="0" max="100" value="${sound.volume*100}"><div class="row"><button id="mute">${sound.muted?tr('Unmute','Aktivizo'):tr('Mute','Hesht')}</button><button id="pause">${sound.playing?tr('Pause','Ndalo'):tr('Play','Luaj')}</button></div><button class="link" id="toSongs">${tr('Songs','Këngët')} ${arrow}</button>`
+ el('#toSongs').onclick=()=>{panel.hidden=true;archive();el('#songs').scrollIntoView()}
  el<HTMLInputElement>('#volume').oninput=e=>{sound.volume=+(e.target as HTMLInputElement).value/100;sound.mix()}
  el('#mute').onclick=()=>{sound.muted=!sound.muted;sound.mix();translateSound();el('#mute').focus()}
  el('#pause').onclick=()=>{if(sound.playing)sound.pause();else sound.start();translateSound();el('#pause').focus()}

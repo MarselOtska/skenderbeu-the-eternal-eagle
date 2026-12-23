@@ -120,7 +120,7 @@ npm run build
 npm run preview -- --port 5187
 ```
 
-Scroll or use the arrow keys. Click a work to study it, press Escape to return. Sound is off until you ask for it. `?quality=cinema` adds ambient occlusion, film finishing and KTX2 normal maps.
+Scroll or use the arrow keys. Click a work to study it, press Escape to return. Sound is off until you ask for it. The Archive also holds five Albanian recordings from 1917 to 1919. `?quality=cinema` adds ambient occlusion, film finishing and KTX2 normal maps.
 
 To run the browser checks, install Google Chrome, leave the preview on port 5187 and run:
 
@@ -140,7 +140,7 @@ npm test
 | Vite | Build and development server |
 | Blender and Cycles (Python) | Rooms, stone and baked light |
 | glTF, Meshopt, KTX2, WebP | Compressed models and textures |
-| Web Audio | Synthesised wind and tone |
+| Web Audio | Synthesised wind, lahuta-like strings, drums and chant |
 | MFLUX with Z-Image Turbo | AI-generated landscapes |
 | Playwright | Browser checks and screenshots |
 

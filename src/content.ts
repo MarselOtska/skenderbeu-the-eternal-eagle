@@ -24,3 +24,12 @@ export const places:[string,Pair][]=[
  ['Lezhë',['The lords met here in 1444. Skënderbeu died in the same town in 1468.','Këtu u mblodhën princat më 1444. Skënderbeu vdiq në po këtë qytet më 1468.']],
  ['Niš',['The Ottoman defeat near Niš in 1443 preceded Skënderbeu’s return.','Disfata osmane pranë Nishit më 1443 i parapriu kthimit të Skënderbeut.']]
 ]
+
+// Historical recordings. Titles as catalogued, in modern spelling.
+export const songs=[
+ {id:'himni',year:1918,title:'Himni i Flamurit',en:'Hymn to the Flag',by:'Giuseppe Mauro',url:'https://commons.wikimedia.org/wiki/File:Himni_i_Flamurit_(1918).ogg',source:'Wikimedia Commons'},
+ {id:'betimi',year:1918,title:'Betimi mi flamur',en:'The Oath on the Flag',by:'Asdreni',url:'https://www.loc.gov/item/jukebox-28612/',source:'Library of Congress'},
+ {id:'flamuri',year:1919,title:'Flamuri',en:'The Flag',by:'Antoniou Brothers',url:'https://www.loc.gov/item/jukebox-34143/',source:'Library of Congress'},
+ {id:'djema',year:1917,title:'Të gjithë ne, o djema',en:'All of Us, O Boys',by:'Giuseppe Mauro',url:'https://www.loc.gov/item/jukebox-26997/',source:'Library of Congress'},
+ {id:'mall',year:1918,title:'Dëshirim i mëmëdheut',en:'Longing for the Motherland',by:'Giuseppe Mauro',url:'https://www.loc.gov/item/jukebox-27607/',source:'Library of Congress'}
+]

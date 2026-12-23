@@ -30,4 +30,4 @@ The chapters, study views, archive and languages remain available in every case.
 
 ## Sound
 
-Off until requested. Wind is synthesised noise placed in space and moved with the camera. Four quiet oscillators give the rooms a low tone. No audio files are used.
+Off until requested. Wind is synthesised noise placed in space and moved with the camera. Four quiet oscillators give the rooms a low tone. Inside the gate, `src/Era.ts` adds a lahuta-like bowed string, a drum that grows through the war years, a distant bell, torch fire and a wordless men's chant over a held drone; the bell and chant remain at the end. These are synthesised impressions, not recordings or period music. Five historical songs in the Archive play on request and silence the ambience while they do.

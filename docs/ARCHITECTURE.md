@@ -12,6 +12,7 @@ src/Finish.ts         optional cinema pipeline
 src/Atmosphere.glsl   mist
 src/Film.glsl         peripheral softness and grain
 src/Sound.ts          synthesised ambience
+src/Era.ts            lahuta, drum, bell and fire
 production/           Blender scene, generators, source images
 qa/                   browser checks, measurements, screenshot tools
 ```

@@ -42,7 +42,17 @@ Each has colour, normal and roughness maps at 1024 px. Normal maps also exist as
 
 ## Audio
 
-None. Sound is synthesised in `src/Sound.ts`.
+The ambience is synthesised in `src/Sound.ts` and `src/Era.ts`. The Archive also plays five historical recordings from `public/songs`, converted to mono with light noise reduction:
+
+| File | Recording | Source |
+| --- | --- | --- |
+| `himni.mp3` | Himni i Flamurit, Giuseppe Mauro, 1918 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Himni_i_Flamurit_(1918).ogg) |
+| `betimi.mp3` | Betimi mi flamur, Asdreni, Victor, 1918 | [Library of Congress](https://www.loc.gov/item/jukebox-28612/) |
+| `flamuri.mp3` | Flamuri, Antoniou Brothers, Victor, 1919 | [Library of Congress](https://www.loc.gov/item/jukebox-34143/) |
+| `djema.mp3` | Të gjithë ne, o djema, Giuseppe Mauro, Victor, 1917 | [Library of Congress](https://www.loc.gov/item/jukebox-26997/) |
+| `mall.mp3` | Dëshirim i mëmëdheut, Giuseppe Mauro, Victor, 1918 | [Library of Congress](https://www.loc.gov/item/jukebox-27607/) |
+
+The four Victor recordings are listed as public domain in the United States, where recordings published before 1926 are free. Commons lists the fifth as public domain. Rights elsewhere, and in the underlying songs, were not separately cleared. None is known to be about Skënderbeu himself, and the lyrics have not been transcribed.
 
 ## Fonts and libraries
 
